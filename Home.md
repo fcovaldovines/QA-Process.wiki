@@ -1,21 +1,25 @@
-Welcome to the QA-Process wiki!
+# Welcome to the QA-Process wiki!
 
-Objective: The main idea is setup the steps, procedures, templates and all considerations to define a QA Process for every company that need to implement one. 
+## Objective: The main idea is setup the steps, procedures, templates and all considerations to define a QA Process for every company that need to implement one. 
 
-Tools:
-Selenium IDE
-http://www.seleniumhq.org/projects/ide/
-Template for Automation (Java)
-https://github.com/Ardesco/Selenium-Maven-Template
+## QA Profile
+[QA Profile](https://drive.google.com/open?id=11yWOPoJCdknZzt2kZfhsPVkdD5b_CmY3U739rXpJqKY)
 
+**Tools:**
 
-Phase 1. 
+[Selenium IDE](http://www.seleniumhq.org/projects/ide/)
+[Template for Automation (Maven)](https://github.com/Ardesco/Selenium-Maven-Template)
+
+**Phase 1. **
 Make a Map of the product and define the common workflows 
 
-Define a test plan (insert link here of the template one page test plan)
+Define a test plan:
+(insert link here of the template one page test plan)
 
 Define the structure where all the files of the test record with selenium IDE will be organized
 (insert here the regular structure )
+
+
 
 
 
