@@ -1,5 +1,3 @@
-# QA PROFILE
-
 Responsible for ensuring the quality of a product or service, meets the established standards of quality and use the metrics to stay focus in the weakness parts of the product to improve until the product is stable, reliable and scalable. 
 
 ## Main Tasks 
