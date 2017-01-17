@@ -16,8 +16,22 @@ Make a Map of the product and define the common workflows
 Define a test plan:
 (insert link here of the template one page test plan)
 
+*************************************************************************************
+
 Define the structure where all the files of the test record with selenium IDE will be organized
 (insert here the regular structure )
+
+
+**************************************************************************************
+How To Handle the most common elements with the framework:
+Textbox by ID:
+driver.findElement(By.id("email")).clear();
+driver.findElement(By.id("email")).sendKeys("francisco+admin@agavelab.com");
+
+Button by ID:
+{driver.findElement(By.xpath("//button[@type='submit']")).click();}
+
+
 
 
 
