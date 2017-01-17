@@ -29,8 +29,10 @@ Define the structure where all the files of the test record with selenium IDE wi
 > driver.findElement(By.id("email")).clear();
 > driver.findElement(By.id("email")).sendKeys("francisco+admin@agavelab.com");
 
-Button by ID:
+### Button by ID:
 > driver.findElement(By.xpath("//button[@type='submit']")).click();
+
+
 
 
 
