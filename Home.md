@@ -3,7 +3,7 @@
 ## Objective: Create a guide with the steps, procedures, templates and all considerations to define a QA Process for every company that need to implement one. 
 
 ## QA Profile
-[QA Profile](https://drive.google.com/open?id=11yWOPoJCdknZzt2kZfhsPVkdD5b_CmY3U739rXpJqKY)
+[QA Profile](https://github.com/fcovaldovines/QA-Process/wiki/QA-Profile)
 
 **Tools:**
 
