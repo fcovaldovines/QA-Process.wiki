@@ -1,5 +1,3 @@
-# Welcome to the QA-Process wiki!
-
 ## Objective: Create a guide with the steps, procedures, templates and all considerations to define a QA Process for every company that need to implement one. 
 
 ## QA Profile
