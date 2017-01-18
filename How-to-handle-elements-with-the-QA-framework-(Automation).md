@@ -86,9 +86,9 @@ package digitory;
     `public void testRoleAdminAdmin() throws Exception {`
         `driver.get(baseUrl + "/login");`
         `driver.findElement(By.id("email")).clear();`
-        `driver.findElement(By.id("email")).sendKeys("francisco+admin@agavelab.com");`
+        `driver.findElement(By.id("email")).sendKeys("frank@samuraijack.com");`
         `driver.findElement(By.id("password")).clear();`
-        `driver.findElement(By.id("password")).sendKeys("Punk8805");`
+        `driver.findElement(By.id("password")).sendKeys("PUNKROCK");`
         `driver.findElement(By.xpath("//button[@type='submit']")).click();`
     `}`
 
