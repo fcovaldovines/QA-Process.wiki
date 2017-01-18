@@ -19,8 +19,6 @@ Define a test plan:
 Define the structure where all the files of the test record with selenium IDE will be organized
 (insert here the regular structure )
 
-**************************************************************************************
-## How To Handle the most common elements with the framework
 
 
 
