@@ -1,13 +1,41 @@
 
 ## How To Handle the most common elements with the framework
 
-### Textbox by ID:
+### Textbox:
 > driver.findElement(By.id("email")).clear();
 > driver.findElement(By.id("email")).sendKeys("francisco+admin@agavelab.com");
 
-### Button by ID:
+### Button:
 > driver.findElement(By.xpath("//button[@type='submit']")).click();
 
+###Scrollbar:
+
+###Checkbox
+
+###Radio button
+
+###Fill data in a table
+
+###Pause
+
+###Waits
+
+###PopUp (all the interactions possible)
+
+###Mouse over
+
+###Right click (interaction)
+
+###Drag and drop
+
+
+###Double click 
+
+###Delete cache
+
+###Open something in other tab
+
+###Verify (pending to define the list validations)
 
 
 
