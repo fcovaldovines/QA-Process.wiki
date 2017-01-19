@@ -24,6 +24,11 @@
 ### Web Technologies (text in the body)
 `.//*[@id='content']/div/div[1]/div/div/div[1]/div[1]/h3/span`
 
+### Web APIs & DOM (link in body)
+`.//*[@id='content']/div/div[1]/div/div/div[1]/div[1]/ul/li[1]/a`
+
+`<a href="/en-US/docs/Web/Reference/API">Web APIs & DOM</a>`
+
 ### Learn the best of web development (text in the body)
 `.//*[@id='newsletterForm']/h2`
 
@@ -33,3 +38,13 @@
 `.//*[@id='newsletterEmailInput']`
 
 `<input id="newsletterEmailInput" class="form-input newsletter-input-email" name="email" required="" placeholder="you@example.com" size="30" type="email"/>`
+
+
+### Sign Up Now (button)
+
+`.//*[@id='newsletter-submit']`
+
+`<button id="newsletter-submit" class="button positive" type="submit">Sign up now</button>`
+
+
+
