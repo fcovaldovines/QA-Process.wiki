@@ -78,6 +78,14 @@
 
 `<a href="/docs/MDN/About">About MDN</a>`
 
+### Language selector (dropdown)
 
+.//*[@id='language']
 
+<select id="language" class="autosubmit" name="lang">
 
+### Language selected English (US) (en- US)
+
+`.//*[@id='nav-platform-submenu']/div[1]/ul/li[1]/a`
+
+`<option title="English (US)" value="en-US"> English (US) (en-US) </option>`
