@@ -46,5 +46,38 @@
 
 `<button id="newsletter-submit" class="button positive" type="submit">Sign up now</button>`
 
+### Learn Web Development (Square Pink)
+
+`.//*[@id='content']/div/div[2]/div/div[1]/a`
+
+`<a href="/en-US/docs/Learn">`
+
+### Text Learn Web Development  (text inside the square)
+
+`.//*[@id='content']/div/div[2]/div/div[1]/a/span`
+
+### Link "read more at hacks.mozilla.org" 
+
+`.//*[@id='content']/div/div[3]/div/div[1]/h2/span/a`
+
+### Title of the blog post
+
+`.//*[@id='content']/div/div[3]/div/div[1]/ul/li[1]/h2/a`
+
+`<a href="https://hacks.mozilla.org/2017/01/prototyping-a-subcontinent-scale-sculpture-in-a-frame/" rel="bookmark">Prototyping a subcontinent scale sculpture in A-Frame</a>`
+
+### Link in Help improve MDN section (Getting started)
+
+`.//*[@id='content']/div/div[4]/div/div/div[2]/div/div[1]/ul/li[1]/a`
+
+`<a href="/en-US/docs/MDN/Getting_started">Getting started</a>`
+
+### Link in the bottom "About MDN"
+
+`.//*[@id='main-footer']/div/div/div[1]/div/ul/li[1]/a`
+
+`<a href="/docs/MDN/About">About MDN</a>`
+
+
 
 
