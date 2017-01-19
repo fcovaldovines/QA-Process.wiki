@@ -1,0 +1,35 @@
+Home Logo
+.//*[@id='main-header']/div/a
+
+<a class="logo" href="/en-US/">Mozilla Developer Network</a>
+
+Web technologies menu
+.//*[@id='main-nav']/ul/li[1]/a
+
+<div id="nav-platform-submenu" class="submenu submenu-cols-2 js-submenu open" style="z-index: 99999; display: block;" aria-hidden="false">
+
+HTML (inside the web technologies)
+.//*[@id='nav-platform-submenu']/div[1]/ul/li[1]/a
+
+<a href="/en-US/docs/Web/HTML">HTML</a>
+
+Title (shared knowledge for the open web)
+.//*[@id='content']/div/div[1]/div/h1
+
+Search bar
+<input id="home-q" class="search-input" name="q" placeholder="Search the docs" type="search"/>
+
+.//*[@id='home-q']
+
+Web Technologies (text in the body)
+.//*[@id='content']/div/div[1]/div/div/div[1]/div[1]/h3/span
+
+Learn the best of web development (text in the body)
+.//*[@id='newsletterForm']/h2
+
+<h2 class="newsletter-teaser">Learn the best of web development</h2>
+
+Text field (sign up for our newsletter:)
+.//*[@id='newsletterEmailInput']
+
+<input id="newsletterEmailInput" class="form-input newsletter-input-email" name="email" required="" placeholder="you@example.com" size="30" type="email"/>
