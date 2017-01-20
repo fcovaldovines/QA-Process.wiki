@@ -24,10 +24,13 @@
 ### Web Technologies (text in the body)
 `.//*[@id='content']/div/div[1]/div/div/div[1]/div[1]/h3/span`
 
-### Web APIs & DOM (link in body)
+*********************************************************************
+### Web APIs & DOM (link in body){This is the link to the next PAGE}
 `.//*[@id='content']/div/div[1]/div/div/div[1]/div[1]/ul/li[1]/a`
 
 `<a href="/en-US/docs/Web/Reference/API">Web APIs & DOM</a>`
+
+*********************************************************************
 
 ### Learn the best of web development (text in the body)
 `.//*[@id='newsletterForm']/h2`
@@ -89,3 +92,49 @@
 `.//*[@id='nav-platform-submenu']/div[1]/ul/li[1]/a`
 
 `<option title="English (US)" value="en-US"> English (US) (en-US) </option>`
+
+**********************************************************************************************+
+
+Those are the element of the section for Web APIs & DOM
+
+### Web API reference (Title of the new page)
+
+`.//*[@id='wiki-document-head']/h1`
+
+###  Document Object Model (Title of the link)
+
+`.//*[@id='wikiArticle']/div/div[1]/dl[1]/dt[1]/a`
+
+`<a href="/en-US/docs/DOM">Document Object Model</a>`
+
+ ### Community (Text)
+
+`.//*[@id='Community']`
+
+`<h2 id="Community" class="Community">Community</h2>`
+
+*************************************************************************************
+### Index of all Web API Interfaces (Link) {This is the link to the next PAGE}
+
+`.//*[@id='wikiArticle']/div/div[2]/ul[2]/li/a`
+
+`<a href="/en-US/docs/Web/API">Index of all Web API interfaces</a>`
+
+**************************************************************************************
+
+### Web APIs (title)
+
+`.//*[@id='wiki-document-head']/h1`
+
+### Learn the best of web development (Title of section)
+
+`.//*[@id='newsletterForm']/h2`
+
+`<h2 class="newsletter-teaser">Learn the best of web development</h2>`
+
+### Button to hide 
+
+`.//*[@id='newsletterHide']`
+
+`<button id="newsletterHide" class="only-icon newsletter-hide" type="button">`
+
