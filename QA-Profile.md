@@ -1,7 +1,7 @@
-Responsible for ensuring the quality of a product or service, meets the established standards of quality and use the metrics to stay focus in the weakness parts of the product to improve until the product is stable, reliable and scalable. 
+Responsible for the creation of great software products, executing a Quality Assurance process that provides the structure and documentation track the improvements in the quality and for the bug reporting, until the product is stable, reliable and scalable. 
 
 ## Main Tasks 
-* Review requirements, specifications and technical design documents to provide timely and meaningful feedback
+* Review and understand of the requirements, specifications and technical design documents to provide timely and meaningful feedback
 * Create detailed, comprehensive and well-structured test plans and test cases
 * Estimate, prioritize, plan and coordinate testing activities
 * Design, develop and execute automation scripts using open source tools
@@ -31,9 +31,9 @@ Responsible for ensuring the quality of a product or service, meets the establis
 ## Key Competencies
 * Attention to detail
 * Communication skills - verbal and written
-* Data collection, management and analytic skills to be to interact with all the teams
-* Problem analysis and problem solving
+* An enthusiasm for entrepreneurship and startup culture
+* Problem solving
 * Planning and organizing
-* Decision-making
+* User of mobile/social software
 * Customer service orientation
 * Teamwork
